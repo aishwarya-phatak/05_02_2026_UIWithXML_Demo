@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">05_02_2026_UIWithXML_Demo</string>
+    <string name="welcome_message">Welcome TO Bitcode</string>
+    <string name="batch_name">Android Feb 2026</string>
+    <string name="username">Enter the username</string>
+    <string name="city">Enter the City</string>
+    <string name="submit">Submit</string>
+
+    <string-array name="student_names">
+        <item>Ashish</item>
+        <item>Atharva</item>
+        <item>Suved</item>
+        <item>Ashwini</item>
+    </string-array>
 </resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="one">1</integer>
+    <integer name="two">2</integer>
+    <integer-array name="roll_numbers">
+        <item>12342</item>
+        <item>12453</item>
+        <item>12876</item>
+        <item>12987</item>
+        <item>12097</item>
+    </integer-array>
+</resources>
